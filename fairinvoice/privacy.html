@@ -376,10 +376,18 @@
     <li>Signing in does not upload documents. A separate confirmation is required
         to create a <a href="#quote-links">customer link</a>.</li>
     <li><strong>Who processes it:</strong> Google Firebase (Authentication and Cloud Functions,
-        which check and delete the account) and RevenueCat (purchase records).</li>
+        which check and delete the account), RevenueCat (purchase records) and, only if you turn on
+        email news, Resend (the mailing list).</li>
     <li><strong>Shared with Ownspend:</strong> the same sign-in also works in Ownspend, our
         budgeting app, because both apps use one sign-in service. Deleting the account deletes
         the sign-in for both apps. Each app keeps its own Pro purchase.</li>
+    <li><strong>Email news and tips (optional, off by default, from 1.6.1):</strong> a signed-in account
+        with a verified email can turn on <em>Email me news and tips</em> in Account &amp; purchases
+        (iPhone, iPad, Mac, Android and the web). Only then is the account&rsquo;s email address added
+        to our FairInvoice mailing list at <strong>Resend</strong> (Resend, Inc., United States), which
+        sends those occasional emails for us. Turning it off removes you from the list; every email
+        also has an unsubscribe link. Deleting the account deletes your contact at Resend. The list
+        never receives your invoices or anything else from the app, and it is not used for ads.</li>
     <li><strong>How long:</strong> the account is kept until you delete it.</li>
     <li><strong>Deleting it:</strong> in the app, <em>Settings &rarr; Account &amp; purchases
         &rarr; Delete account</em> (iPhone, iPad, Mac and Android), or on the web in FairInvoice's
