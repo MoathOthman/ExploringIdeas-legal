@@ -32,31 +32,35 @@
 <div class="wrap">
   <p><a href="index.html">&larr; FairInvoice</a></p>
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: 24 November 2026</p>
+  <p class="muted">Last updated: 18 December 2026</p>
 
   <div class="summary-card">
-    <strong>The short version:</strong> An account is optional. Without one, nothing about you leaves your device except the anonymous diagnostics below. FairInvoice has no servers for your data.
-    Every invoice, estimate, receipt, client, business detail and job-site photo you add is stored
-    <strong>entirely on your device</strong> and <strong>never transmitted to us</strong>.
-    Signing in to the optional account <strong>never uploads or syncs your invoices</strong>. Optional iCloud Sync (off by default) keeps a copy in <em>your own</em> iCloud account &mdash; never on our servers.
-    What the app does send us is small and anonymous: <strong>usage statistics, crash reports,
-    and a device record for our own notification service</strong> &mdash; never your documents,
-    not linked to you (except feedback you choose to send from Settings, and the <a href="#account">optional account</a> if you create one), never used to track you.
-    Push announcements are on by default once you have seen the &ldquo;Hear about what&rsquo;s new&rdquo;
-    screen (see <a href="#announcements">App announcements</a>), and you can turn them off in Settings. The only
-    thing that ever leaves your phone with your business on it is a PDF <em>you</em> choose to
-    share, sent to whoever <em>you</em> send it to.
+    <strong>The short version:</strong> You can make invoices, quotes and receipts without signing in.
+    Documents are stored locally by default. Optional iCloud Sync uses your personal iCloud.
+    Creating a <a href="#quote-links">customer link</a> uploads the quote you confirm to our server.
+    Signing in alone does not upload your documents. This policy also covers purchase linking,
+    diagnostics, notifications and feedback. We do not track you across apps or websites.
   </div>
 
-  <h2>Your business data stays on your device</h2>
-  <p>FairInvoice is a local-first invoice, estimate, and receipt maker. Everything you enter
-  &mdash; your business profile, logo, clients, line items, prices, tax rates, payment
-  instructions, every document you create and any job-site photos you attach &mdash; is stored on your device: on iPhone, iPad
-  and Mac using Apple's SwiftData framework, and on Android in a database inside the app (see
-  <a href="#android">FairInvoice for Android</a>). This data <strong>never leaves your device</strong> and is
-  <strong>never transmitted to us or anyone else</strong>. Signing in to the
-  <a href="#account">optional account</a> <strong>never uploads or syncs your invoices</strong>, clients or
-  business details, and there is no FairInvoice server that stores them. If you turn on iCloud Sync, your data is also stored in your personal iCloud account &mdash; see the next section.</p>
+  <h2>Where your business data is stored</h2>
+  <p>On iPhone, iPad and Mac, FairInvoice uses SwiftData. On Android it uses a local database
+  (see <a href="#android">FairInvoice for Android</a>). You choose when to export a backup,
+  share a PDF or enable cloud features.</p>
+
+  <h2 id="quote-links">Customer links for quotes (optional, iPhone, iPad and Mac)</h2>
+  <p>When you sign in and confirm the upload, we store a copy of that quote under your account ID
+  to show it to your customer and record their decision. This includes document and revision IDs,
+  the quote number, business and customer names, packages, descriptions, quantities, prices,
+  taxes, discounts, currency, terms and expiry. Only include information you have permission to share.</p>
+  <p>Anyone with the link can read the quote and, while it is pending, select a package and approve it,
+  request changes or decline. We store the response, including the entered name, time, selected option
+  and any message, with the quote. The entered name is not proof of identity. We do not use the
+  quote or response for advertising. If you received a link, contact the sender about the quote.</p>
+  <p>Use Revoke customer link to end access early. Revocation stops access but keeps the record.
+  We schedule deletion of the hosted quote and response 30 days after expiry. Deleting a local
+  document, deleting the app or signing out does not revoke a link. Revoke links before closing your
+  account. To request earlier removal, email <a href="mailto:kenz@kenzapps.com">kenz@kenzapps.com</a>
+  with the quote number and date. Do not send the private link.</p>
 
   <h2>iCloud Sync (optional)</h2>
   <p>iCloud Sync is <strong>off by default</strong>. If you turn it on (a Pro feature), FairInvoice uses Apple's CloudKit
@@ -109,7 +113,7 @@
   never about your clients or invoices, and they can only reach you if you also allow
   notifications. They are on by default once you have seen the &ldquo;Hear about what&rsquo;s
   new&rdquo; screen, which says so before it asks. If you were already using FairInvoice before
-  version 1.7 and never saw that screen, they stay <strong>off</strong> until you answer a
+  version 1.6.1 and never saw that screen, they stay <strong>off</strong> until you answer a
   one-time card on the Dashboard, &ldquo;Hear about what&rsquo;s new?&rdquo;, with <em>Keep on</em>
   or <em>No thanks</em>; the card does not come back after you answer. You can switch
   announcements on or off at any time in <em>Settings &rarr; App announcements</em>, and that
@@ -166,7 +170,7 @@
   Push notifications from us never include your clients, invoices, amounts, or anything you
   typed. Your own reminders can show an invoice number or a client name (and a payment reminder
   the amount) on your screen, because they are built on your device from your own data.</p>
-  <p id="followups"><strong>Invoice follow-ups (from 1.7):</strong> two kinds of local
+  <p id="followups"><strong>Invoice follow-ups (from 1.6.1):</strong> two kinds of local
   notification, worked out and scheduled on your device: a one-time nudge at 10:00 the day after
   you first set up the app, if you have not sent an invoice yet (iPhone and iPad), and a check
   about a week after you send an invoice (or the day after it is due) asking whether it has been
@@ -265,10 +269,8 @@
   leave client details and other sensitive information out of it. To have it deleted, email us
   from the same address.</p>
 
-  <h2>What the App Store privacy label says</h2>
-  <p>FairInvoice's App Store privacy label lists exactly this. Nothing is <strong>used for
-  tracking</strong>. Every item is <strong>not linked to your identity</strong>, except the
-  Send Feedback items and the optional account items at the end of this list:</p>
+  <h2>App privacy details</h2>
+  <p>We do not use this data for tracking. The list identifies which data can be linked to you.</p>
   <ul>
     <li><strong>Identifiers &mdash; Device ID:</strong> App Functionality, Analytics, Developer's
         Advertising or Marketing.</li>
@@ -285,21 +287,24 @@
         your masked IP address.</li>
     <li><strong>Other Data &mdash; Other Data Types:</strong> Analytics (message-delivery
         statistics from Firebase Cloud Messaging).</li>
-    <li><strong>User Content &mdash; Other User Content:</strong> Analytics (anonymous
-        feature-usage codes, and the optional note you may add when you turn off Pro's renewal).</li>
+    <li><strong>User Content &mdash; Other User Content:</strong> App Functionality and Analytics.
+        Hosted quotes and responses are linked to the owner account. Optional cancellation notes
+        are anonymous analytics.</li>
     <li><strong>Contact Info &mdash; Email Address</strong> and <strong>User Content &mdash;
         Customer Support:</strong> App Functionality, <strong>linked to you</strong> &mdash; only
         when you choose to send feedback, so we can reply (see <em>Send Feedback</em> above), or,
         for the email address, when you create the <a href="#account">optional account</a>.</li>
     <li><strong>Identifiers &mdash; User ID:</strong> App Functionality, <strong>linked to
         you</strong> &mdash; only if you create the <a href="#account">optional account</a>.</li>
+    <li><strong>Contact Info &mdash; Name:</strong> App Functionality, <strong>linked to
+        you</strong> when you sign in with Google or include names in a hosted quote or response.</li>
   </ul>
   <p>"Developer's Advertising or Marketing" on Device ID and Product Interaction is the app
   announcements (see <a href="#announcements">App announcements</a>; switch them off in Settings) and the in-app messages described above &mdash; our own messages about
   FairInvoice and our other apps, never third-party ads. Version 1.6 adds nothing to this list:
   the weekly summary, the year recap and job-site photos stay on your device (or in your own
   iCloud), the in-app message events are the Device ID and Product Interaction items above, and
-  the status check carries no identifier. Version 1.7 adds the <a href="#account">optional
+  the status check carries no identifier. Version 1.6.1 adds the <a href="#account">optional
   account</a> (its User ID and email address, and Purchase History linked to it, only if you
   create one); the invoice follow-ups are local notifications made on your device, and their usage statistics are the
   anonymous feature-usage codes above. If a future version ever transmits anything more, we
@@ -345,22 +350,31 @@
   an anonymous in-app purchase event (which product and its price) so we can see how the app is
   doing; it is not linked to you.</p>
 
-  <h2 id="account">Optional account (from 1.7; Android 1.2.1)</h2>
-  <p>FairInvoice works fully without an account, and buying or restoring Pro never needs one.
-  Nothing asks you to sign in. If you choose to, you can create an email account in
-  <em>Settings &rarr; Account &amp; purchases</em> (or on <a href="#web">FairInvoice on the web</a>).
-  Its only purpose is to let you use your Pro purchase on the web and on your other devices.</p>
+  <h2 id="account">Optional account (from 1.6.1; Android 1.2.1)</h2>
+  <p>Create invoices, save local quotes, buy Pro and restore purchases without signing in.
+  An account lets you link Pro across devices and, on Apple devices, create and manage customer links.
+  Sign in under <em>Settings &rarr; Account &amp; purchases</em>.</p>
   <ul>
     <li><strong>What is collected:</strong> your email address; your password, which is handled
         by Google Firebase Authentication &mdash; we never see it; a Firebase user ID; the
         verification and sign-in metadata Firebase keeps (including the IP address a sign-in came
         from); and the RevenueCat customer ID <code>fairinvoice:&lt;id&gt;</code>, which links
         your Pro purchase history to the account.</li>
-    <li><strong>What is never collected:</strong> signing in <strong>never uploads or syncs your
-        invoices</strong>, estimates, receipts, clients, photos or business details. They stay on
-        your device (and in your own iCloud, if you use iCloud Sync). The account is never linked
-        to the anonymous diagnostics, the notification service or the push token described on
-        this page, and RevenueCat never receives your email.</li>
+    <li><strong>Sign in with Apple or Google (optional, from 1.6.1):</strong> instead of a
+        password you can continue with Apple or Google.
+        <ul>
+          <li><strong>Apple</strong> gives the account your email address (or, if you choose
+              <em>Hide My Email</em>, a private relay address that forwards to you) and an Apple
+              user ID. FairInvoice does not request your name from Apple.</li>
+          <li><strong>Google</strong> gives the account your email address, your name, your
+              profile photo URL and a Google user ID.</li>
+          <li>All of it is stored by Google Firebase Authentication on the account record and
+              is <strong>never used for analytics</strong> or sent to RevenueCat. If you use more
+              than one way to sign in, the account sheet lists them.</li>
+          <li>The same Apple or Google sign-in also works in Ownspend (see below).</li>
+        </ul></li>
+    <li>Signing in does not upload documents. A separate confirmation is required
+        to create a <a href="#quote-links">customer link</a>.</li>
     <li><strong>Who processes it:</strong> Google Firebase (Authentication and Cloud Functions,
         which check and delete the account) and RevenueCat (purchase records).</li>
     <li><strong>Shared with Ownspend:</strong> the same sign-in also works in Ownspend, our
@@ -371,8 +385,10 @@
         &rarr; Delete account</em> (iPhone, iPad, Mac and Android), or on the web in FairInvoice's
         Settings. Instructions are also at
         <a href="https://apps.puzzpics.com/fairinvoice/delete-account.html">apps.puzzpics.com/fairinvoice/delete-account.html</a>.
-        Deleting removes the Firebase sign-in (email, password and user ID) and its server
-        record. What remains: your App Store or Google Play billing records, kept by Apple or
+        Deleting removes the Firebase sign-in (email, password and user ID, and any Apple or
+        Google sign-in details) and its server record. If the account uses Sign in with Apple,
+        you confirm with Apple first and the app's Sign in with Apple access is then revoked;
+        a Google sign-in is disconnected from the app. What remains: your App Store or Google Play billing records, kept by Apple or
         Google, and RevenueCat's purchase record under the pseudonymous
         <code>fairinvoice:&lt;id&gt;</code>, no longer connected to any email. To have that
         RevenueCat record removed too, email
@@ -502,17 +518,15 @@
   <p>FairInvoice is a business utility. It is not directed at children under 13 and does not
   knowingly collect personal data from them.</p>
 
-  <h2>Data breach risk</h2>
-  <p>Because your invoices and clients are stored on your device and are never uploaded &mdash;
-  except to your own iCloud if you turn on iCloud Sync &mdash; there is no FairInvoice database
-  of your business to breach. If your device is compromised,
-  that is governed by your device's own security &mdash; we recommend using a strong passcode
-  and your device's biometric lock.</p>
+  <h2>Protecting your data</h2>
+  <p>Use a passcode or biometric lock to protect local documents. Share customer links only
+  with intended recipients. If you suspect that a link has been forwarded, revoke it and
+  contact us about any information you need removed from the hosted copy.</p>
 
   <h2>Retention</h2>
-  <p>Your documents, clients, items, job-site photos and business profile live only on your device and are deleted
-  when you delete FairInvoice or delete them yourself. Unless you turn on iCloud Sync there is no cloud copy,
-  so we recommend using <em>Settings &rarr; Back up</em> to export a backup file of anything important.
+  <p>Local documents are removed when you delete them or uninstall the app.
+  For shared quotes see <a href="#quote-links">customer link retention</a>. Your iCloud
+  data and exported backups are separate. Keep a backup of important documents.
   The optional account is kept until you delete it (see <a href="#account">Optional account</a>).</p>
 
   <h2>Changes to this policy</h2>
